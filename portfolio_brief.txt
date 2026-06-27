@@ -1,0 +1,24 @@
+﻿Dialysis Access Innovation Stakeholder Value Simulator
+
+Positioning:
+Healthcare Product Analytics | Medtech Stakeholder Value Modeling | Payer Coverage Analytics | Dialysis Access Workflow Analytics
+
+Portfolio narrative:
+This project models the potential stakeholder value of a hypothetical needle-reducing dialysis access innovation. It separates clinic operational upside, manufacturer reimbursement economics, and payer coverage value rather than forcing all value and cost into one ROI number.
+
+Latest model refinement:
+The payer view now uses an incremental reimbursement framework. Instead of treating the full new product reimbursement as an extra cost, it compares new product reimbursement against the existing pathway reimbursement. Payer value is then modeled through total cost of care savings, including acute events, access interventions, hospitalizations, missed-session acute care, catheter-risk reduction, care management burden, and value-based care upside.
+
+Suggested resume entry:
+
+Dialysis Access Innovation Stakeholder Value Simulator | Healthcare Product & Payer Analytics Project
+- Built a dialysis access innovation stakeholder value simulator to model clinic operational upside, manufacturer reimbursement economics, and payer coverage value for a hypothetical needle-reducing vascular access device.
+- Designed a scenario-based payer value model using incremental reimbursement cost, total cost of care savings, hospitalization reduction, access intervention avoidance, adherence impact, catheter-risk reduction, care management savings, and value-based care upside.
+- Created an executive-facing dashboard with stakeholder-specific value waterfalls, coverage readiness logic, tooltip explanations, workflow pathway comparison, and model-logic pages to clarify who receives value, who pays cost, and what evidence would support payer coverage.
+
+Short interview answer:
+This project was inspired by my experience in the dialysis medical-device space, but it does not use confidential company data. I rebuilt the model as a stakeholder value and payer coverage simulator because a single ROI number can be misleading in medtech. The clinic may benefit from faster workflow and reduced routine cannulation supplies, the manufacturer captures reimbursed device revenue, and the payer evaluates whether incremental reimbursement is justified by lower total cost of care, fewer complications, fewer hospitalizations, better adherence, and stronger patient outcomes.
+
+Copyright and use:
+Copyright © 2026 Andi Wang. All rights reserved. Shared for portfolio review purposes only. No part may be copied, reused, redistributed, or presented as another person's work without written permission.
+
